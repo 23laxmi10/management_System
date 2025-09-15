@@ -1,0 +1,4 @@
+6295	laxmi	IT	Mumbai	2003-10-23	8928739886	laxmipatel8928739886@gmail.com	325678945656	students/6295.jpg
+6296	Swati	IT	Thane	2004-01-23	5697545644	fgurryrgfttq2@546.com	987545221357	students/6296.jpg
+6312	Arif	IT	Mumbai	2003-02-04	9967463251	hndghgfe@gtyh.com	354877595669	students/6312.jpg
+6308	Nikhat	IT	Nagpur	2005-04-12	1235764094	hndghgfe@gtyh.com	354877595669	students/6308.jpg
